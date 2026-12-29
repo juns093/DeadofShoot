@@ -4,6 +4,10 @@
 
 `Unity 6` `C#` `URP` `Cinemachine` `3D`
 
+![타이틀 화면](Screenshots/01-title.jpg)
+![Stage 1 복도](Screenshots/02-stage1.jpg)
+![다가오는 좀비](Screenshots/03-zombie.jpg)
+
 ## 스테이지
 
 - **Stage 1**: 직접 이동하며 좀비를 처치하고 탈출 지점까지 갑니다.
